@@ -23,8 +23,8 @@ class Device:
 
 # Instantiate devices
 devices = [
-    Device("microcontroller", -40, 85, 2, 5, "Low-power embedded controller"),
-    Device("heater", -40, 0, 21, 12, "Heating element for temperature control"),
-    Device("screen", -25, 70, 1, 5, "Display screen"),
-    Device("fan", 30, 85, 5, 5, "Cooling fan")
+    Device("microcontroller", -40, 85, 0.3, 5, "Low-power embedded controller"),
+    # Device("heater", -40, -10, 21, 12, "Heating element for temperature control"),
+    Device("screen", -25, 70, 0.3, 5, "Display screen"),
+    #Device("fan", 30, 85, 5, 5, "Cooling fan")
 ]
