@@ -231,3 +231,13 @@ class Solar:
             print(f"Daily profile plot saved to {save_path}")
         except KeyError:
             print(f"No data available for date {date}")
+    def print_status(self):
+        """Print human-readable status."""
+        summary = self.get_data_summary()
+        print("Solar System Summary:")
+        print(f"- Data points: {summary['data_points']}")
+        print(f"- Date range: {summary['date_range'][0]} to {summary['date_range'][1]}")
+        print(f"- Years covered: {summary['years_covered']}")
+        print(f"- Location: {summary['location']}")
+        print(f"- Tilt: {summary['tilt']}°")
+        print(f"- STC Power: {summary['p_stc']} W")
